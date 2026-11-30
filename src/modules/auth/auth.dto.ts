@@ -60,3 +60,15 @@ export class ResetPasswordDTO {
   @MinLength(6)
   newPassword: string
 }
+
+export class ChangePasswordDTO {
+  @ApiProperty({ description: 'Current Password' })
+  @IsString()
+  @IsNotEmpty()
+  currentPassword: string
+
+  @ApiProperty({ description: 'New Password' })
+  @IsString()
+  @MinLength(6)
+  newPassword: string
+}
